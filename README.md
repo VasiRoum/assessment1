@@ -81,3 +81,36 @@ npm install
 
 # Start the server
 npm start
+```
+
+---
+
+## ✅ My Implementation (Vasilis)
+
+### Smart Contract Used
+
+**USDC (USD Coin)** on Ethereum Mainnet:
+- Contract: [0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48](https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48)
+
+### API Endpoint
+
+- **Endpoint:** `GET /api/blockchainApiTest`
+- **Description:** Fetches USDC contract data (name, symbol, totalSupply) from Ethereum Mainnet via Infura
+
+### Running the Project
+
+I used **bun** instead of npm:
+
+```bash
+# Install dependencies
+bun install
+
+# Start the server
+bun run start
+```
+
+### Result
+
+The API response is shown in `result.png`:
+
+![API Result](result.png)
